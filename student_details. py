@@ -1,0 +1,20 @@
+
+# Student Details Program
+
+print(" STUDENT DETAILS ")
+
+name = input("Enter student name: ")
+age = int(input("Enter age: "))
+student_id = input("Enter student ID: ")
+course = input("Enter course name: ")
+university = input("Enter university name: ")
+
+print("\nSTUDENT INFORMATION ")
+
+print("Name:", name)
+print("Age:", age)
+print("Student ID:", student_id)
+print("Course:", course)
+print("University:", university)
+
+print("")
